@@ -1,6 +1,6 @@
 cask "linkgate" do
-  version "0.4.5"
-  sha256 "8be17bebdff0a2106f85cf5c30bf96f953385fd2a705f8bec983d9812fc09097"
+  version "0.4.6"
+  sha256 "b38ce916bb325d4a84a3b9c4a55f180a31a81b640775142d6cf2ca8bc825fc1f"
 
   url "https://github.com/jasonwentf/linkgate/releases/download/v#{version}/Linkgate-#{version}.dmg"
   name "Linkgate"
